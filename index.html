@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>María Belén Gramajo · Senior Data Analyst</title>
+<meta name="claude:search" content="Portfolio web minimalista de una analista de datos senior especializada en business intelligence e impacto social. Presenta tableros de Power BI, una tesina con R, trayectoria profesional y contacto, con casos de estudio que se abren en detalle. Fondo blanco, tipografía sobria y acento verde petróleo con una franja de barras ascendentes. También conocido como portafolio profesional, web de currículum o sitio personal.">
+<meta name="description" content="Senior Data Analyst en Barcelona, licenciada en Estadística. Más de 10 años en los sectores sanitario, público y social con Power BI, Tableau, SQL y Python.">
+<meta property="og:title" content="María Belén Gramajo · Senior Data Analyst">
+<meta property="og:description" content="Business intelligence y estadística al servicio del impacto social. Tableros y análisis para el sector público y social.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mbgramajo.github.io/og.png">
+<meta property="og:url" content="https://mbgramajo.github.io/">
+<link rel="canonical" href="https://mbgramajo.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306323a'/%3E%3Crect x='7' y='18' width='4' height='7' fill='%237fc4c4'/%3E%3Crect x='14' y='13' width='4' height='12' fill='%237fc4c4'/%3E%3Crect x='21' y='8' width='4' height='17' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: minimalista, a tono con su LinkedIn. Blanco, tinta petróleo, un único gesto: las barras ascendentes de su portada. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1a1d);--ink:light-dark(#0f2a2f,#e4eeee);--soft:light-dark(#5a6f72,#9db3b5);--rule:light-dark(#e2e9e9,#1d3539);--teal:light-dark(#0b5d63,#6cc0c0);--deep:#06323a;--wrap:1120px;--pad:clamp(20px,5vw,56px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:40px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:600;text-wrap:balance}
+a{color:inherit;text-decoration-color:var(--teal);text-decoration-thickness:1.5px;text-underline-offset:4px}
+a:hover{color:var(--teal)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:4px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0;font-family:inherit;font-size:16px;font-weight:500;line-height:1;color:var(--teal);background:none;border:0;border-bottom:1.5px solid currentColor;cursor:pointer;text-decoration:none}
+.btn:hover{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:24px;flex-wrap:wrap}
+.top .me{font-weight:600;text-decoration:none}
+.top nav{display:flex;gap:4px 20px;flex-wrap:wrap}
+.top nav a{text-decoration:none;color:var(--soft);padding-block:10px}
+.top nav a:hover{color:var(--ink)}
+.hero{padding-block:clamp(56px,10vw,128px) 0}
+.hero h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.03em;line-height:1}
+.role{font-size:clamp(20px,2.2vw,26px);line-height:1.35;color:var(--soft);max-width:28em;margin:20px 0 40px}
+.role b{color:var(--ink);font-weight:500}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0;padding-top:24px;border-top:1px solid var(--rule)}
+.facts dt{color:var(--soft);font-size:15px;margin-bottom:4px}
+.facts dd{margin:0}
+.bars{display:flex;align-items:flex-end;gap:clamp(4px,.8vw,10px);height:clamp(120px,18vw,200px);margin-top:clamp(56px,8vw,96px)}
+.bars i{flex:1;background:var(--teal);opacity:.16;border-radius:2px 2px 0 0;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+.bars i:nth-last-child(-n+6){opacity:.85}
+@keyframes grow{from{transform:scaleY(0)}}
+@media (max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap">
+  <header class="top">
+    <a class="me" href="#inicio">María Belén Gramajo</a>
+    <nav aria-label="Secciones">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h1>María Belén Gramajo</h1>
+    <p class="role"><b>Senior Data Analyst.</b> Business intelligence y estadística al servicio del impacto social.</p>
+    <dl class="facts">
+      <div><dt>Base</dt><dd>Barcelona. Español, catalán e inglés</dd></div>
+      <div><dt>Herramientas</dt><dd>Power BI (DAX, Power Query), Tableau, Looker Studio, SQL, BigQuery, R, Python</dd></div>
+      <div><dt>Disponibilidad</dt><dd>Abierta a nuevas oportunidades: presencial, híbrido o remoto</dd></div>
+    </dl>
+    <div class="bars" id="bars" aria-hidden="true"></div>
+  </section>
+</div>
+
+<style>
+.sec{padding-block:clamp(72px,10vw,128px)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px 48px;margin-bottom:clamp(32px,5vw,56px)}
+.head h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em}
+.head p{margin:0;color:var(--soft);max-width:36em}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 48px;padding-block:clamp(28px,4vw,44px);border-bottom:1px solid var(--rule)}
+.item .when{color:var(--soft);font-variant-numeric:tabular-nums}
+.item h3{font-size:clamp(21px,2.2vw,26px);letter-spacing:-.01em;margin-bottom:10px}
+.item p{margin:0 0 10px;max-width:38em}
+.item .tools{color:var(--soft);font-size:15px}
+.item .result{color:var(--teal);font-weight:500}
+.stat{font-size:clamp(34px,4vw,48px);font-weight:600;letter-spacing:-.03em;color:var(--teal);line-height:1;margin:6px 0 8px;display:block}
+.stat + small{display:block;color:var(--soft);font-size:15px;max-width:16em;line-height:1.45}
+@media (max-width:760px){.head,.item{grid-template-columns:minmax(0,1fr)}.stat{margin-top:10px}}
+</style>
+<main class="wrap">
+<section class="sec" id="proyectos" aria-labelledby="t-proy">
+  <div class="head">
+    <h2 id="t-proy">Proyectos</h2>
+    <p>Una selección de tableros y análisis para gobierno, energía, salud y organizaciones sociales. Cada caso cuenta la pregunta de partida, qué hice y qué cambió.</p>
+  </div>
+  <ul class="list">
+    <li class="item">
+      <div><span class="when">2017, BA Lab, Buenos Aires</span><span class="stat">98,9&nbsp;%</span><small>de 1.502 personas dijo «sí» a donar órganos en la campaña de las PASO 2017</small></div>
+      <div>
+        <h3>Donación y trasplante de órganos en la Ciudad de Buenos Aires</h3>
+        <p>Un tablero de control para el Instituto de Trasplante que después se abrió a toda la ciudadanía como datos abiertos.</p>
+        <p class="result">Tuvo repercusión en redes y medios especializados. Escribí la nota que lo presentó en el blog de BA Lab.</p>
+        <p class="tools">Power BI, datos abiertos, Excel</p>
+        <button class="btn" data-case="caso-donacion">Leer el caso</button>
+      </div>
+    </li>
+    <li class="item">
+      <div><span class="when">Prueba técnica, datos de 2024</span></div>
+      <div>
+        <h3>Servicio de limpieza en equipamientos municipales de Barcelona</h3>
+        <p>Coste, horas y personal de limpieza de cada equipamiento de la ciudad, en un mapa y con filtros por distrito, barrio y tipo de equipamiento.</p>
+        <p class="result">Del dato en bruto a un tablero de dos páginas con modelo en estrella, en una sola jornada.</p>
+        <p class="tools">Power BI, DAX</p>
+        <button class="btn" data-case="caso-limpieza">Ver el tablero</button>
+      </div>
+    </li>
+    <li class="item">
+      <div><span class="when">2019–2021, Gobierno de la Ciudad de Buenos Aires</span></div>
+      <div>
+        <h3>Tablero de gestión de Atención Ciudadana</h3>
+        <p>Seguimiento del volumen y la eficiencia de los trámites y servicios de Atención Ciudadana en 2020, dentro de la Dirección General de Gestión de Demanda Ciudadana.</p>
+        <p class="result">En ese puesto integré 20 fuentes de datos y reduje un 40&nbsp;% el tiempo de procesamiento automatizando consultas SQL.</p>
+        <p class="tools">Power BI, DAX, SQL, Excel</p>
+        <button class="btn" data-case="caso-gcba">Leer el caso</button>
+      </div>
+    </li>
+    <li class="item">
+      <div><span class="when">2013–2018, Balance Energético Nacional</span></div>
+      <div>
+        <h3>Consumo eléctrico en Argentina</h3>
+        <p>La evolución del consumo eléctrico del país según el Balance Energético Nacional, reunida en un solo tablero.</p>
+        <p class="tools">Power BI, SQL, Excel</p>
+        <button class="btn" data-case="caso-energia">Leer el caso</button>
+      </div>
+    </li>
+    <li class="item">
+      <div><span class="when">2020–2022, Fundació BarcelonActua</span><span class="stat" style="font-size:22px;letter-spacing:0;margin-top:12px">Publicada en 2026</span></div>
+      <div>
+        <h3>Jóvenes migrantes en el programa BACStation</h3>
+        <p>Mi tesina de la Licenciatura en Estadística (UNR): quiénes llegaban al programa, en qué condiciones lo hacían y cómo evolucionaban durante el acompañamiento de la Fundación.</p>
+        <p class="result">Publicada en 2026 en la revista Dissertatio Estadística, de la Facultad de Ciencias Económicas y Estadística de la UNR. Aportó evidencia para que la Fundació tomara mejores decisiones con datos.</p>
+        <p class="tools">R, Zoho CRM, SQL, Excel</p>
+        <button class="btn" data-case="caso-tesina">Leer el caso</button>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.tl li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 48px;padding-block:22px;border-bottom:1px solid var(--rule)}
+.tl .when{color:var(--soft);font-variant-numeric:tabular-nums}
+.tl h3{font-size:19px;margin-bottom:4px}
+.tl h3 span{display:block;font-weight:400;font-size:16px;color:var(--soft);margin-top:2px}
+.tl h3{margin-bottom:8px!important}
+.tl p{margin:0;max-width:38em}
+.tl li.now .when{color:var(--teal);font-weight:500}
+.serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin:0;padding:0;list-style:none}
+.serv li{padding-block:22px;border-top:1px solid var(--rule)}
+.serv h3{font-size:19px;margin-bottom:6px}
+.serv p{margin:0;color:var(--soft);max-width:30em}
+@media (max-width:760px){.tl li,.serv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="trayectoria" aria-labelledby="t-tray">
+  <div class="head">
+    <h2 id="t-tray">Trayectoria</h2>
+    <p>Más de 10 años convirtiendo datos en decisiones en los sectores sanitario, público y social, en Argentina y en España.</p>
+  </div>
+  <ol class="tl" reversed>
+    <li class="now"><span class="when">2026 – actualidad</span><div><h3>Hospital Sant Joan de Déu Barcelona <span>Técnica analista de datos, Experiencia del Paciente</span></h3><p>Automaticé más de 40 informes recurrentes con Power Automate, SharePoint y Power BI, valido cuestionarios PREM con R y SPSS y construyo los cuadros de mando que usan los equipos clínicos y de gestión.</p></div></li>
+    <li><span class="when">2024 – 2025</span><div><h3>Consultora independiente <span>Datos e impacto social</span></h3><p>Cuadros de mando en Power BI y Tableau para 9 clientes, entre ellos Jerárquicos Salud. La automatización del reporting redujo un 70&nbsp;% el trabajo manual.</p></div></li>
+    <li><span class="when">2023 – 2024</span><div><h3>Fundació BarcelonActua <span>Responsable de Datos y Medición de Impacto</span></h3><p>Lideré el área de datos y tecnología: integración y calidad de datos de más de 3.000 personas beneficiarias en Zoho CRM y SQL, con tratamiento conforme al RGPD, y cuadros de mando para dirección y financiadores.</p></div></li>
+    <li><span class="when">2021 – 2022</span><div><h3>Ministerio de Salud de Córdoba, Argentina <span>Analista de datos senior</span></h3><p>Integré más de 200.000 registros de encuestas en BigQuery, diseñé tableros en Looker Studio y reduje un 60&nbsp;% los tiempos de entrega de reportes.</p></div></li>
+    <li><span class="when">2019 – 2021</span><div><h3>Gobierno de la Ciudad de Buenos Aires <span>Master Data Analyst</span></h3><p>Tableros en Power BI con 20 fuentes integradas e indicadores para evaluar 15 programas de gobierno.</p></div></li>
+    <li><span class="when">2015 – 2019</span><div><h3>Poder Judicial de la Nación, GCBA, GiPA y GVG <span>Analista de datos</span></h3><p>Datos abiertos y tableros en el Gobierno de la Ciudad, la primera exploración nacional de expedientes judiciales en Tableau y estudios de mercado y opinión pública.</p></div></li>
+  </ol>
+</section>
+
+<section class="sec" id="aporto" aria-labelledby="t-serv">
+  <div class="head">
+    <h2 id="t-serv">Lo que aporto</h2>
+    <p>Del dato en bruto a la decisión, con herramientas que ya usan los equipos.</p>
+  </div>
+  <ul class="serv">
+    <li><h3>Business intelligence</h3><p>Power BI (DAX, Power Query), Tableau y Looker Studio, con indicadores alineados con los objetivos de cada equipo.</p></li>
+    <li><h3>Datos y CRM</h3><p>SQL, BigQuery y Zoho CRM. Integración de fuentes y calidad del dato.</p></li>
+    <li><h3>Modelización</h3><p>Modelos predictivos, regresión logística, segmentación y clustering en R y Python.</p></li>
+    <li><h3>Automatización</h3><p>Power Automate y SharePoint para que los informes recurrentes se hagan solos.</p></li>
+    <li><h3>Encuestas y experiencia</h3><p>Qualtrics, validación estadística de cuestionarios e indicadores de experiencia.</p></li>
+    <li><h3>Reconocimientos</h3><p>Premio «Visualización en Energía Innova» y mención especial a «Mejor Visualización de Datos».</p></li>
+  </ul>
+</section>
+
+<style>
+.about .txt p{margin:0 0 18px;max-width:36em;color:var(--ink)}
+.about .txt .edu{color:var(--soft);font-size:15px;padding-top:18px;border-top:1px solid var(--rule)}
+.about .txt p:first-child{font-size:clamp(20px,2vw,23px);line-height:1.45}
+</style>
+<section class="sec about" id="sobre-mi" aria-labelledby="t-about">
+  <div class="head">
+    <h2 id="t-about">Sobre mí</h2>
+    <div class="txt">
+      <p>Soy licenciada en Estadística y llevo más de 10 años convirtiendo datos en decisiones en los sectores sanitario, público y social.</p>
+      <p>Hoy trabajo en la Dirección de Experiencia del Paciente del Hospital Sant Joan de Déu. Antes lideré el área de datos de la Fundació BarcelonActua y trabajé en analítica para el Ministerio de Salud de Córdoba y el Gobierno de la Ciudad de Buenos Aires.</p>
+      <p>Mi trabajo empieza por una pregunta: ¿qué necesita saber quien va a tomar la decisión? Me motiva que el análisis sirva para algo más grande: organizaciones más eficaces y con más impacto en las personas.</p>
+      <p class="edu">Licenciatura en Estadística, Universidad Nacional de Rosario. Posgrado en Creación de Proyectos Sociales y Gestión de ONG, Universitat de Barcelona. Máster en Creación de Proyectos Sociales y ONG, Universitat de Barcelona (en curso).</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.contact{background:var(--deep);color:#fff}
+.contact .wrap{padding-block:clamp(72px,10vw,120px)}
+.contact h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em;margin-bottom:28px}
+.contact .mail{font-size:clamp(24px,3.6vw,44px);font-weight:500;letter-spacing:-.02em;color:#fff;text-decoration-color:#7fc4c4;overflow-wrap:anywhere}
+.contact .row{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:32px;align-items:center}
+.contact .btn{color:#cfe8e8}
+.contact .btn:hover{color:#fff}
+#copied{color:#cfe8e8;min-height:1.6em}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:#8fb3b5;font-size:15px;padding-block:24px;border-top:1px solid #ffffff1f}
+</style>
+<footer class="contact" id="contacto" aria-labelledby="t-contact">
+  <div class="wrap">
+    <h2 id="t-contact">Hablemos</h2>
+    <a class="mail" href="mailto:mariabelengramajo@gmail.com">mariabelengramajo@gmail.com</a>
+    <div class="row">
+      <button class="btn" id="copy" type="button">Copiar email</button>
+      <a class="btn" href="https://www.linkedin.com/in/mariabelengramajo">LinkedIn</a>
+      <a class="btn" href="https://tally.so/r/mD9x2b">Formulario de contacto</a>
+      <a class="btn" href="CV.pdf">Descargar CV</a>
+      <span id="copied" role="status" aria-live="polite"></span>
+    </div>
+  </div>
+  <div class="wrap foot"><span>María Belén Gramajo, Senior Data Analyst</span><span>Barcelona</span></div>
+</footer>
+
+<style>
+dialog{width:min(720px,calc(100% - 24px));max-height:calc(100dvh - 48px);border:0;border-radius:12px;padding:0;background:var(--bg);color:var(--ink);box-shadow:0 24px 64px #06323a55}
+dialog::backdrop{background:#06323ab3}
+dialog[open]{animation:up .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(16px);opacity:0}}
+.case-top{padding:32px clamp(20px,4vw,44px) 24px;border-bottom:1px solid var(--rule);position:relative}
+.case-top .when{color:var(--soft);font-size:15px}
+.case-top h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;margin-top:8px;padding-right:80px}
+.close{position:absolute;top:24px;right:clamp(12px,3vw,32px);min-height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.case-body{padding:clamp(20px,4vw,44px)}
+.case-body h3{font-size:18px;margin:28px 0 8px;color:var(--teal)}
+.case-body h3:first-child{margin-top:0}
+.case-body p,.case-body ul{margin:0 0 12px}
+.case-body ul{padding-left:20px}
+.shots{margin:4px 0 0;display:grid;gap:12px}
+.shots img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--rule)}
+.shots figcaption{font-size:14px;color:var(--soft)}
+.case-links{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}
+.hbars{display:grid;gap:12px;margin:8px 0 4px}
+.hbars span{display:flex;justify-content:space-between;font-size:15px;color:var(--soft)}
+.hbars span b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.hbar{height:10px;background:var(--rule);border-radius:2px;margin-top:4px}
+.hbar i{display:block;height:100%;background:var(--teal);border-radius:2px}
+</style>
+
+<dialog id="caso-donacion" aria-labelledby="h-don">
+  <header class="case-top"><span class="when">2017, BA Lab, Gobierno de la Ciudad de Buenos Aires</span><h2 id="h-don">Donación y trasplante de órganos en la Ciudad de Buenos Aires</h2><button class="close" data-close>Cerrar</button></header>
+  <div class="case-body">
+    <h3>El punto de partida</h3>
+    <p>El objetivo era visualizar los datos de donación y trasplante de órganos y tejidos de la Ciudad y hacerlos públicos, para que cualquier persona pudiera consultarlos.</p>
+    <h3>Qué hice</h3>
+    <p>Como analista en la Dirección General de Proyectos de Ciudad Inteligente y Gobierno Abierto, trabajé junto al Instituto de Trasplante y la Gerencia Operativa de Datos para ordenar los registros y construir un tablero de control en Power BI. Después, los datos se publicaron como conjunto de datos abiertos en el portal de la Ciudad.</p>
+    <h3>Lo que mostraron los datos</h3>
+    <ul>
+      <li>En la campaña «Hoy también elegís ser donante de órganos», durante las PASO 2017, 1.486 de 1.502 manifestaciones de voluntad fueron positivas. Más del 70&nbsp;% eran de mujeres residentes en la Ciudad.</li>
+      <li>Entre enero de 2012 y septiembre de 2017, 753 pacientes se trasplantaron en instituciones privadas y 130 en públicas.</li>
+      <li>En el mismo período hubo 463 donantes en instituciones privadas y 296 en públicas.</li>
+    </ul>
+<div class="hbars" aria-label="Pacientes trasplantados entre enero de 2012 y septiembre de 2017">
+      <div><span>Trasplantes en instituciones privadas <b>753</b></span><div class="hbar"><i style="width:85.3%"></i></div></div>
+      <div><span>Trasplantes en instituciones públicas <b>130</b></span><div class="hbar"><i style="width:14.7%"></i></div></div>
+    </div>
+    <h3>Resultado</h3>
+    <p>El tablero se difundió públicamente y tuvo repercusión en redes sociales y medios especializados. Escribí la nota que lo presentó en el blog de BA Lab.</p>
+    <div class="case-links">
+      <a class="btn" href="https://medium.com/balab/un-pacto-para-vivir-c8682e10c6e4">Leer la nota en Medium</a>
+      <!-- PENDIENTE: enlace público al tablero de Power BI -->
+    </div>
+  </div>
+</dialog>
+
+<dialog id="caso-limpieza" aria-labelledby="h-lim">
+  <header class="case-top"><span class="when">Prueba técnica, datos de 2024</span><h2 id="h-lim">Servicio de limpieza en equipamientos municipales, Barcelona</h2><button class="close" data-close>Cerrar</button></header>
+  <div class="case-body">
+    <h3>El punto de partida</h3>
+    <p>En un proceso de selección me pidieron analizar el servicio de limpieza de los equipamientos de Barcelona: cuánto cuesta, cuántas horas y cuánto personal dedica a cada uno, y cómo cambia entre barrios y tipos de equipamiento. Lo resolví en un día.</p>
+    <h3>Qué hice</h3>
+    <ul>
+      <li>Un modelo en estrella con dos tablas de hechos (limpieza y equipamientos) y dimensiones de barrios, geografía y equipamientos.</li>
+      <li>Medidas en DAX, como el coste promedio por equipamiento.</li>
+      <li>Una página de resumen ejecutivo con indicadores clave, un mapa del personal por equipamiento y el coste por barrio y tipo de equipamiento.</li>
+      <li>Una página de detalle con la tabla por equipamiento y los mismos filtros por distrito, barrio, tipo y equipamiento.</li>
+    </ul>
+    <h3>Herramientas</h3>
+    <p>Power BI, DAX.</p>
+    <h3>El tablero</h3>
+    <figure class="shots">
+      <a href="limpieza-1.jpg"><img src="limpieza-1.jpg" width="1600" height="900" loading="lazy" alt="Página Resumen Ejecutivo: cinco indicadores (92 equipamientos, 154,89 mil horas, 2.787,94 mil euros, 101,3 personas y 30.304 euros de coste promedio), filtros, gráfico de columnas por barrio y mapa de personal por equipamiento"></a>
+      <a href="limpieza-2.jpg"><img src="limpieza-2.jpg" width="1600" height="900" loading="lazy" alt="Página Detalle: tabla con horas, coste y personal de limpieza por equipamiento y fila de totales"></a>
+      <figcaption>Resumen ejecutivo y detalle. Recreación web del tablero original de Power BI, con sus datos de 2024.</figcaption>
+    </figure>
+    <div class="case-links"><a class="btn" href="limpieza.html">Explorar la versión interactiva</a></div>
+  </div>
+</dialog>
+
+<dialog id="caso-gcba" aria-labelledby="h-gcba">
+  <header class="case-top"><span class="when">2020, Gobierno de la Ciudad de Buenos Aires, Dirección General de Gestión de Demanda Ciudadana</span><h2 id="h-gcba">Tablero de gestión de Atención Ciudadana</h2><button class="close" data-close>Cerrar</button></header>
+  <div class="case-body">
+    <h3>El punto de partida</h3>
+    <p>El área de Atención Ciudadana gestiona trámites y servicios para toda la Ciudad. El objetivo era seguir cuántos trámites y servicios entraban y con qué eficiencia se resolvían.</p>
+    <h3>Qué hice</h3>
+    <p>Preparé los datos con SQL y Excel y diseñé un tablero en Power BI, con modelo en DAX, para seguir el volumen y la eficiencia de trámites y servicios durante 2020.</p>
+    <h3>En el puesto</h3>
+    <ul><li>Integré 20 fuentes de datos y reduje un 40&nbsp;% el tiempo de procesamiento automatizando consultas SQL.</li><li>Diseñé indicadores de desempeño que los equipos directivos usaban para evaluar 15 programas de gobierno.</li></ul>
+    <h3>Herramientas</h3>
+    <p>Power BI, DAX, SQL, Excel.</p>
+    <!-- PENDIENTE: enlace al tablero y, si los hay, resultados concretos (tiempos, volumen, decisiones tomadas) -->
+  </div>
+</dialog>
+
+<dialog id="caso-energia" aria-labelledby="h-ene">
+  <header class="case-top"><span class="when">2013–2018, Balance Energético Nacional</span><h2 id="h-ene">Consumo eléctrico en Argentina</h2><button class="close" data-close>Cerrar</button></header>
+  <div class="case-body">
+    <h3>El punto de partida</h3>
+    <p>El Balance Energético Nacional publica cada año cuánta energía consume el país, pero en tablas difíciles de comparar entre años.</p>
+    <h3>Qué hice</h3>
+    <p>Reuní y limpié los datos de 2013 a 2018 con SQL y Excel y los llevé a un tablero de Power BI para ver la evolución del consumo eléctrico de un vistazo.</p>
+    <h3>Herramientas</h3>
+    <p>Power BI, SQL, Excel.</p>
+    <!-- PENDIENTE: enlace al tablero y principal hallazgo -->
+  </div>
+</dialog>
+
+<dialog id="caso-tesina" aria-labelledby="h-tes">
+  <header class="case-top"><span class="when">2020–2022, Fundació BarcelonActua</span><h2 id="h-tes">Jóvenes migrantes en el programa BACStation</h2><button class="close" data-close>Cerrar</button></header>
+  <div class="case-body">
+    <h3>El punto de partida</h3>
+    <p>La Fundació BarcelonActua acompaña a jóvenes migrantes con su programa BACStation. Quería entender mejor a quién llegaba y si el acompañamiento marcaba una diferencia.</p>
+    <h3>Qué hice</h3>
+    <p>En mi tesina de la Licenciatura en Estadística analicé los registros del CRM de la Fundación con R y SQL para describir las características de los jóvenes que entraron al programa, sus condiciones iniciales y su evolución a lo largo del acompañamiento.</p>
+    <h3>Resultado</h3>
+    <p>El trabajo aportó evidencia para mejorar la toma de decisiones de la Fundación y reforzar sus intervenciones sociales con datos.</p>
+    <h3>Herramientas</h3>
+    <p>R, Zoho CRM, SQL, Excel, PowerPoint, Word.</p>
+    <h3>Publicación</h3>
+    <p>El trabajo «Resultados del acompañamiento de la Fundación BarcelonActua hacia el colectivo migrante en el período 2020-2022» se publicó en noviembre de 2026, a invitación de la revista, en <em>Dissertatio Estadística. Trabajos finales: recensión de tesinas y prácticas profesionales de la carrera</em> (año X, n.º 10, ISSN 2591-5215), editada por el Colegio de Graduados en Ciencias Económicas de Rosario, el Consejo Profesional de Ciencias Económicas de Santa Fe (Cámara II) y la Facultad de Ciencias Económicas y Estadística de la Universidad Nacional de Rosario.</p>
+    <div class="case-links"><a class="btn" href="https://heyzine.com/flip-book/de63e8341b.html">Leer la publicación</a><a class="btn" href="https://www.cpcesfe2.org.ar/revistas-digitales-dissertatio-edicion-2026/">Ver la revista</a></div>
+  </div>
+</dialog>
+
+<script>
+{
+  const b = document.getElementById('bars');
+  const n = innerWidth < 600 ? 18 : 32;
+  b.innerHTML = Array.from({length:n}, (_, i) => {
+    const h = 18 + 78 * (i / (n - 1)) ** 1.6 + (i % 3 === 1 ? -6 : i % 4 === 0 ? 5 : 0);
+    return `<i style="height:${Math.max(8, Math.min(100, h)).toFixed(1)}%;animation-delay:${i * 25}ms"></i>`;
+  }).join('');
+
+  document.querySelectorAll('[data-case]').forEach(btn => btn.addEventListener('click', e => {
+    const d = document.getElementById(btn.dataset.case);
+    if (d && d.showModal) { e.preventDefault(); d.showModal(); }
+  }));
+  document.querySelectorAll('dialog').forEach(d => {
+    d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
+  });
+
+  const copy = document.getElementById('copy'), msg = document.getElementById('copied');
+  copy.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('mariabelengramajo@gmail.com'); msg.textContent = 'Email copiado'; }
+    catch { msg.textContent = 'Selecciona el email para copiarlo'; }
+    setTimeout(() => msg.textContent = '', 2500);
+  });
+}
+</script>
+</body>
+</html>
